@@ -1,0 +1,194 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: url(./assets/net1.webp);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-attachment: fixed;
+
+}
+#nbar div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-content: center;
+}
+i{
+    color: whitesmoke;
+    margin-top: 10px;
+    font-size: 25px;
+}
+#nbar{
+    width: 100vw;
+    height: 50px;
+    background: linear-gradient(to right,blue,rgba(213, 10, 213, 0.804),red);
+}
+#nav{
+    display:flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: center;
+
+    
+}
+#logo img{
+    height: 150px;
+    width: 200px;
+}
+#lang{
+    background-color: black;
+    color: white;
+    height: 40px;
+    width: 120px;
+    font-weight: bold;
+    border-radius: 5px;
+    text-shadow: 10px 10px 10px white;
+
+}
+.nav-items button{
+    background-color: red;
+    color :white;
+    font-weight: bold;
+    height: 40px;
+    width: 80px;
+    border-radius: 5px;
+}
+
+
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+}
+::placeholder{
+    color: white;
+    font-size: 18px;
+    
+} 
+p{
+    font-family: Arial, Helvetica, sans-serif;
+}  
+#p2{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+.p1{
+    color: white;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+#p3{
+    color: white;
+    font-size: 16px;
+
+}
+
+.input{
+    display:flex;
+    justify-content: center;
+    gap: 10px;
+}
+.input button{
+    background-color: red;
+    color :white;
+    font-weight: bold;
+    height: 50px;
+    width: 200px;
+    border-radius: 5px;
+    font-size: 20px;
+}
+.input input{
+    font-weight: bold;
+    height: 50px;
+    width: 300px;
+    border-radius: 5px;
+    font-size: 20px;
+    background-color: rgba(128, 128, 128, 0.523);
+    border: 1px solid rgb(234, 221, 221);
+}
+
+/* ---------------------------------- */
+
+.net{
+    background-color: black;
+}
+
+.container{
+    display: flex;
+    white-space: nowrap;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    gap: 40px;
+    justify-content: space-around;
+    margin: 60px 150px;
+    
+}
+.head{
+    color: white;
+    font-size: 25px;
+    margin-left: 160px;
+}
+.cnt{
+    display:flex;
+    white-space: nowrap;
+    justify-content: space-around;
+    margin: 60px 150px;
+}
+.cd{
+    height: 260px;
+    width: 280px;
+    border-radius: 12px;
+    background: linear-gradient(rgb(10, 10, 70) ,rgb(46, 2, 46));
+    gap: 20px;
+    /* display: flex; */
+    /* justify-content: auto; */
+    /* align-items: row; */
+
+}
+b{
+    margin-top: 10px;
+    color: white;
+    font-size: 25px;
+    padding: 10px;
+}
+h4{
+    color: rgb(188, 170, 170);
+    padding: 10px;
+}
+
+details{
+    color: white;
+    font-size: 25px;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center; */
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+}
+summary{
+    background-color: rgb(37, 34, 34);
+    padding: 15px;
+    border: 5px solid black;
+    position: relative;
+    list-style: none;
+    
+}
+
+details p{
+    background-color:   rgb(37, 34, 34);
+    padding: 20px;
+}
+summary::after {
+    content: "+";
+    position: absolute;
+    right: 20px;
+    font-size: 30px;
+}
